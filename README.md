@@ -2,7 +2,7 @@
   <img src="banniere-dislexique-v3.webp" alt="dislexique, coder and music lover" width="100%">
 </p>
 
-## Hey, I'm Dislexique
+### Hey, I'm Dislexique
 
 I am a young beginner in development. I currently code mostly in **Python** and will create a project later.
 
