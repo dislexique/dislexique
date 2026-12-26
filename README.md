@@ -23,6 +23,7 @@ I am a young beginner in development. I currently code mostly in **Python** and 
 
 <p align="center">
   <img src="python.webp" alt="Python" width="420">
+  <img src="javascript.webp" alt="Python" width="420">
 </p>
 
 <p align="center">
