@@ -15,7 +15,7 @@ I am a young beginner in development. I currently code mostly in **Python** and 
 ### Projects
 
 <p align="center">
-  <img src="project.webp" alt="Next project" width="420">
+  <img src="IslandPC.webp" alt="Next project" width="420">
 </p>
 
 ### Programming Language
