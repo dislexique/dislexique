@@ -9,7 +9,7 @@ I am a young beginner in development. I currently code mostly in **Python** and 
 <p align="center">
   <a href="https://github.com/dislexique"><img src="btn-github%20(1).webp" alt="GitHub" width="260"></a>
   &nbsp;&nbsp;
-  <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="btn-discord.webp" alt="Discord : dislexiqyx" width="260"></a>
+  <a href="https://discord.com/users/dislexiqyx"><img src="btn-discord.webp" alt="Discord : dislexiqyx" width="260"></a>
 </p>
 
 ### Projects
