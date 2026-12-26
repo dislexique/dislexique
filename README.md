@@ -14,11 +14,11 @@ I am a young beginner in development. I currently code mostly in **Python** and 
 
 ### Projects
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/dislexique/IslandPC"><img src="IslandPC.webp" alt="IslandPC" width="420"></a>
 </p>
 
-<p align="center">
+<p align="right">
   <a href="https://github.com/dislexique/resostretch"><img src="ResoStretch.webp" alt="resostretch" width="420"></a>
 </p>
 
