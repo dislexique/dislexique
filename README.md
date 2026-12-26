@@ -14,12 +14,9 @@ I am a young beginner in development. I currently code mostly in **Python** and 
 
 ### Projects
 
-
-  <a href="https://github.com/dislexique/IslandPC"><img src="IslandPC.webp" alt="IslandPC" width="420"></a>
-</p>
-
-
-  <a href="https://github.com/dislexique/resostretch"><img src="ResoStretch.webp" alt="resostretch" width="420"></a>
+<p align="center">
+  <a href="https://github.com/dislexique/IslandPC"><img src="IslandPC.webp" alt="IslandPC" width="49%"></a>
+  <a href="https://github.com/dislexique/ResoStretch"><img src="ResoStretch.webp" alt="ResoStretch" width="49%"></a>
 </p>
 
 ### Programming Language
