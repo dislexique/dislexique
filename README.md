@@ -22,8 +22,8 @@ I am a young beginner in development. I currently code mostly in **Python** and 
 ### Programming Language
 
 <p align="center">
-  <img src="python.webp" alt="Python" width="420">
-  <img src="javascript.webp" alt="Python" width="420">
+  <img src="python.webp" alt="Python" width="49%">
+  <img src="javascript.webp" alt="Python" width="49%">
 </p>
 
 <p align="center">
