@@ -7,9 +7,9 @@
 I am a young beginner in development. I currently code mostly in **Python** and will create a project later.
 
 <p align="center">
-  <a href="https://github.com/dislexique"><img src="btn-github%20(1).webp" alt="GitHub" width="260"></a>
+  <a href="https://github.com/dislexique"><img src="btn-github%20(1).webp" alt="GitHub" width="49%"></a>
   &nbsp;&nbsp;
-  <a href="https://discord.com/users/dislexiqyx"><img src="btn-discord.webp" alt="Discord : dislexiqyx" width="260"></a>
+  <a href="https://discord.com/users/dislexiqyx"><img src="btn-discord.webp" alt="Discord : dislexiqyx" width="49%"></a>
 </p>
 
 ### Projects
